@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "airports": 86383,
-  "aliases": 111744,
-  "runways": 14902,
+  "airports": 86400,
+  "aliases": 111774,
+  "runways": 17998,
   "shards": 36,
-  "collisions": 4906,
-  "stronger_alias_replacements": 2188,
+  "collisions": 4912,
+  "stronger_alias_replacements": 2190,
   "source": "OurAirports public-domain data"
 }
